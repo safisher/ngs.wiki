@@ -29,9 +29,9 @@ The PIPELINE module is effectively a meta-module and includes the following modu
 The expanded help for each module documents the input files, output files, and required programs needed for that module to function. To view the expanded help for a module use the HELP command. For example to get help on the RUMALIGN module: ngs.sh help rumalign
 
 
-   * [[Ancillary Files|Ancillary]]
-   * [[Notes and Requirements|Notes]]
-   * [[To Do|ToDo]]
+### [[Ancillary Files|Ancillary]]
+### [[Notes and Requirements|Notes]]
+### [[To Do|ToDo]]
 
 ### No Warranty
 

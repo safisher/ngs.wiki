@@ -33,8 +33,7 @@ The expanded help for each module documents the input files, output files, and r
    * [[Notes and Requirements|Notes]]
    * [[To Do|ToDo]]
 
-<br>
-## No Warranty
+### No Warranty
 
 Unless otherwise noted in the individual applications, the following disclaimer applies to all applications provided herein.
 

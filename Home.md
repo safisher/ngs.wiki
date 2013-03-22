@@ -29,33 +29,11 @@ The PIPELINE module is effectively a meta-module and includes the following modu
 The expanded help for each module documents the input files, output files, and required programs needed for that module to function. To view the expanded help for a module use the HELP command. For example to get help on the RUMALIGN module: ngs.sh help rumalign
 
 
-[[Ancillary Files|Ancillary]]
+   * [[Ancillary Files|Ancillary]]
+   * [[Notes and Requirements|Notes]]
+   * [[To Do|ToDo]]
 
-
-## Notes
-
-  - Only tested on Linux OS. Will likely work on a Mac. May work on Windows with Cygwin.
-
-
-## To Do
-
-  - GitHub missing trimming scripts. Need to rewrite existing trimming programs and upload to github. Trimming also needs to log version number.
-  - Better documentation on how to use the pipeline and how the files relate to one another.
-  - Need to untangle POST and perhap create POSTTRIM, POSTBOWTIE and POSTRUM.
-  - Deal with rerunning commands. Example if we run INIT twice, then what happens?
-  - Allow PIPELINE to pick up where it left off. Example, if INIT, FASTQC, and BLAST directories exist, then should it start with the TRIMMING command?
-  - untangle fastqc from trimming. have 2 fastqc commands, one for orig/* and one for trimAT/*.
-  - save rum output in rum.$SPECIES instead of rum.trim. This would have implications in rumalign, rumstatus, htseq, stats, and post
-  - add flag to STATS that will run stats on all samples and output stats to the specified xls file 
-  - need updated trimming scripts. They need to offer version information
-  - make journal output optional
-  - add argument for setting of journal file
-  - make DEBUG an argument
-  - Need to version each module.
-  - Integrate annotateGeneCnts.py into HTSEQ
-  - Update STATS to include percent of unique reads that overlap
-
-
+<br>
 ## No Warranty
 
 Unless otherwise noted in the individual applications, the following disclaimer applies to all applications provided herein.

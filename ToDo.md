@@ -1,3 +1,4 @@
+   * Change RSYNC to append analysis.log rather than squash (ie don't sync the file)
    * GitHub missing trimming scripts. Need to rewrite existing trimming programs and upload to github. Trimming also needs to log version number.
    * Better documentation on how to use the pipeline and how the files relate to one another.
    * Need to untangle POST and perhap create POSTTRIM, POSTBOWTIE and POSTRUM.
@@ -13,3 +14,4 @@
    * Need to version each module.
    * Integrate annotateGeneCnts.py into HTSEQ
    * Update STATS to include percent of unique reads that overlap
+   * remove trailing '/' from sample ID, if present

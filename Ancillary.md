@@ -4,6 +4,7 @@ The Ancillary directory contains files that are not required by any modules prov
 
 ### trimReads.py
 
+<pre>
 usage: trimReads.py [-h] [-v] [-p] [-m MIN_LEN] [-c3 NUM_CUT_3] [-c5 NUM_CUT_5] [-rN] [-rAT REMOVE_AT] [-c CONTAMINANTS_FA] -f FORWARD_FQ [-r REVERSE_FQ] -o OUTPUT_PREFIX
 
 Trim NGS reads.
@@ -53,4 +54,4 @@ Contaminants file (fasta-like file):
 		 * windows: how many k-mers to seek. can not be larger than (contaminant length - k-mer). (default 6)
 		 * percentIdentity: percent identity threshold for trimming method 2 (0.0 < percentIdentity <= 1.0). (default 0.9)
 		 * totalIdentity: total identity threshold for trimming method 2. If this is less than the k-mer size then it will have no impact on trimming. (default 16)
-
+</pre>

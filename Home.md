@@ -4,7 +4,7 @@ ngs is designed to automate the processing of next generation sequencing data. T
 
 Current modules:
 
-		[[HELP|ngs_HELP.md]]: expanded command help (ex: ngs.sh help blast)
+		[[HELP|ngs_HELP]]: expanded command help (ex: ngs.sh help blast)
 		INIT: prepare read file(s) for processing
 		FASTQC: run FastQC
 		BLAST: run blast on randomly sampled subset of reads

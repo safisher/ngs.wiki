@@ -16,7 +16,7 @@ Current modules:
 		BLASTDB: create blast database from reads
 		HTSEQ: run HTSeq on unique mappers from RUM
 		RSYNC: copy data to analyzed directory
-		STAR: run STAR on trimmed reads
+		[[STAR|ngs_STAR]]: run STAR on trimmed reads
 		STATS: print stats from blast, trimming and STAR
 		PIPELINE: run full pipeline
 		VERSION: print version information

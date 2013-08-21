@@ -1,0 +1,23 @@
+## Module: STAR
+
+This module will run the STAR aligner.
+
+<pre>
+Usage:
+	ngs.sh star [-i inputDir] -p numProc -s species [-se] sampleID
+Input:
+	sampleID/INPUTDIR/unaligned_1.fq
+	sampleID/INPUTDIR/unaligned_2.fq (paired-end reads)
+Output:
+	sampleID/star/STAR.bam (all alignments)
+	sampleID/star/STAR_Unique.bam (uniquely aligned reads)
+Requires:
+	STAR ( http://code.google.com/p/rna-star )
+Options:
+	-i inputDir - location of source files (default: trim).
+	-p numProc - number of cpu to use.
+	-s species - species from repository: /lab/repo/resources/star.
+	-se - single-end reads (default: paired-end)
+
+Runs STAR using the trimmed files from sampleID/trim. Output is stored in sampleID/star.
+</pre>

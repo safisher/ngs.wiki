@@ -1,6 +1,6 @@
 ## Module: STAR
 
-This module will run the STAR aligner.
+This module will run the STAR aligner. The STAR alignment program must be installed separately (see Requires below).
 
 <pre>
 Usage:

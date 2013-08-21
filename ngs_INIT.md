@@ -14,7 +14,14 @@ Output:
 Options:
 	-se - single-end reads (default: paired-end)
 
-Expects a directory called 'raw' that contains a subdirectory with demultiplexed reads. The subdirectory's name should be the sample ID. The demultiplexed reads need to be gzipped. The files containing the first reads need to include 'R1' in their filenames and the second read files need to contain 'R2' in the filenames.
+Expects a directory called 'raw' that contains a subdirectory with
+demultiplexed reads. The subdirectory's name should be the sample
+ID. The demultiplexed reads need to be gzipped. The files containing
+the first reads need to include 'R1' in their filenames and the second
+read files need to contain 'R2' in the filenames.
 
-This will uncompress the raw files and place them in a subdirectory called 'orig'. Output files are named 'unaligned_1.fq' (first reads) and 'unaligned_2.fq' (second reads). Only unaligned_1.fq will be generated in the case of single-end reads.
+This will uncompress the raw files and place them in a subdirectory
+called 'orig'. Output files are named 'unaligned_1.fq' (first reads)
+and 'unaligned_2.fq' (second reads). Only unaligned_1.fq will be
+generated in the case of single-end reads.  
 </pre>

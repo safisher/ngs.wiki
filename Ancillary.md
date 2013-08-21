@@ -7,7 +7,7 @@ The Ancillary directory contains files that are not required by any modules prov
 <pre>
 usage: trimReads.py [-h] [-v] [-p] [-m MIN_LEN] [-c3 NUM_CUT_3] [-c5 NUM_CUT_5] [-rN] [-rAT REMOVE_AT] [-c CONTAMINANTS_FA] -f FORWARD_FQ [-r REVERSE_FQ] -o OUTPUT_PREFIX
 
-Trim NGS reads.
+Trim NGS reads (requires Python 2.7 or later).
 
 optional arguments:
   -h, --help            show this help message and exit

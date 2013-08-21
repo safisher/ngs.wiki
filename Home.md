@@ -1,8 +1,6 @@
 ## ngs: Next Generation Sequencing Pipeline
 
-ngs is designed to automate the processing of next generation sequencing data. The master script ngs.sh is used to run the various "modules" that perform individual tasks. Each module should perform a single task. The module name (uppercase) is the command name (lowercase). So for example the 'INIT' module contains the code to perform the 'init' command. 
-
-The TEMPLATE module is an empty, unused module that can be used as an example to build new modules.
+ngs is designed to automate the processing of next generation sequencing data. The master script ngs.sh is used to run the various 'modules' (aka 'commands') that perform individual tasks. Each module should perform a single task. The module name (uppercase) is the command name (lowercase). So for example the 'ngs_INIT.sh' file contains the code for the 'INIT' module that will perform the 'init' command. While the module files end in '.sh', then are not meant to be run outside of the ngs.sh script.
 
 Current modules:
 
@@ -18,15 +16,17 @@ Current modules:
 		BLASTDB: create blast database from reads
 		HTSEQ: run HTSeq on unique mappers from RUM
 		RSYNC: copy data to analyzed directory
-		STATS: print stats from blast, trimming and RUM
+		STAR: run STAR on trimmed reads
+		STATS: print stats from blast, trimming and STAR
 		PIPELINE: run full pipeline
 		VERSION: print version information
+		TEMPLATE: this is an empty module that can be used as an example to build new modules
 
-Modules are designed to be run independently although many modules depend on the output from other modules. For example the TRIM module uses the read files from the 'orig' subdirectory (created by the INIT module) to create the trimmed reads files that it places in the 'trimAT' subdirectory. The RUMALIGN module expects to find reads in the 'trimAT' directory and hence is expected to run after TRIM.
+Modules can be run on their own, although modules may depend on the output from other modules. For example, the INIT module places the raw read files in a directory called 'orig'. The TRIM module, by default, uses the read files from the 'orig' directory and places the trimmed read files in a directory called 'trim'. The STAR module uses the reads from the 'trim' directory and hence is expected to run after TRIM. 
 
-The PIPELINE module is effectively a meta-module and includes the following modules: init, fastqc, blast, trim, star, post, blastdb, htseq, rsync
+The PIPELINE module is effectively a meta-module and runs the following modules: init, fastqc, blast, trim, star, post, blastdb, htseq, rsync
 
-The expanded help for each module documents the input files, output files, and required programs needed for that module to function. To view the expanded help for a module use the HELP command. For example to get help on the RUMALIGN module: ngs.sh help rumalign
+The expanded help for each module documents the input files, output files, and required programs needed for that module to function. To view the expanded help for a module use the HELP command. For example to get help on the BLAST module: ngs.sh help blast
 
 ***
 

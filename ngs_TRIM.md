@@ -30,7 +30,7 @@ The TRIM module uses the trimReads.py program to perform the trimming. trimReads
 
 #### trimReads.py
 
-Trimming will happen in the following order depending on which options are selected:
+**Trimming will happen in the following order depending on which options are selected:**
 
 1. Remove N's from both ends.
 1. Process contaminants file, removing contaminants based on their order in the contaminants file.
@@ -39,7 +39,7 @@ Trimming will happen in the following order depending on which options are selec
 1. Pad paired reads with N's so that they are both the same length. For every N that is added, also add a # to the quality score.
 1. Add "L:X" to the read header with X being the new length of the sequence (including any N's that were added to the sequence).
 
-The contaminants file (fasta-like file) should be formatted as follows:
+**The contaminants file (fasta-like file) should be formatted as follows:**
 
 2. Sequences must be on a single line (ie can't contain line breaks).
 2. No blank lines in file.
@@ -49,25 +49,21 @@ The contaminants file (fasta-like file) should be formatted as follows:
 </pre>
 2. Options:
 
-* **name**: this option is required for every sequence
-* **method**: there are three trimming methods (0 = full contaminant, 1 = mapped contaminant, 2 = identity based). (default 2)
+* **_name_**: this option is required for every sequence
+* **_method_**: there are three trimming methods (0 = full contaminant, 1 = mapped contaminant, 2 = identity based). (default 2)
     - Full contaminant trimming means that when a k-mer is mapped then it is expected that the entire contaminant mapped and the read is trimmed accordingly. For example lets assume we have a k-mer that is located 4 bases from the 5' end of a contaminant. If that k-mer maps then we would shift where we trim the read by 4 bases in the direction of the 5' end of the read. We would then remove all bases from that position to the 3' end of the read, regardless of the additional bases mapped to the contaminant.
     - Mapped contaminant trimming means that when a k-mer is mapped then we extend the mapping and trimmed accord to the mapping. For example lets assume we have a k-mer that is located 4 bases from the 5' end of a contaminant. If that k-mer maps then we would extend the mapped region one base at a time, in the 5' direction until we found a base that didn't map. We would then trim from that postion to the 3' end of the read.
     - If a k-mer maps to the read then the location of the mapping is used to anchor the contaminant to the read. The percent and total identity between the contaminant and the read is computed. If both the percent and total identity are above a user-defined threshold then the read is trimmed from the beginning of the contaminant to the 3' end of the read. If not then the read is not trimmed.
-* **size**: size of k-mer (default 7)
-* **windows**: how many k-mers to seek. can not be larger than (contaminant length - k-mer). (default 6)
-* **percentIdentity**: percent identity threshold for trimming method 2 (0.0 < percentIdentity <= 1.0). (default 0.9)
-* **totalIdentity**: total identity threshold for trimming method 2. If this is less than the k-mer size then it will have no impact on trimming. (default 16)
+* **_size_**: size of k-mer (default 7)
+* **_windows_**: how many k-mers to seek. can not be larger than (contaminant length - k-mer). (default 6)
+* **_percentIdentity_**: percent identity threshold for trimming method 2 (0.0 < percentIdentity <= 1.0). (default 0.9)
+* **_totalIdentity_**: total identity threshold for trimming method 2. If this is less than the k-mer size then it will have no impact on trimming. (default 16)
 
-Here is an example of the contents of a contaminants file:
+**Here is an example of the contents of a contaminants file:**
 
 <pre>
 > name:indexAdapter method:2 percentIdentity:.9 totalIdentity:16 size:10
 AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC
 > name:univAdapter method:2 percentIdentity:.9 totalIdentity:16 size:10
 AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT
-> name:oligo method:2 percentIdentity:.9 totalIdentity:16 size:15
-AAACGACGGCCAGTGAATTGTAATACGACTCACTATAGGCGCTTTTTTTTTTTTTTTTTTTTTTTT
-> name:oligoRT method:2 percentIdentity:.9 totalIdentity:16 size:15
-AAAAAAAAAAAAAAAAAAAAAAAAGCGCCTATAGTGAGTCGTATTACAATTCACTGGCCGTCGTTT
 </pre>

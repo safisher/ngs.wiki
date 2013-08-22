@@ -18,7 +18,6 @@ Options:
 	-p numProc - number of cpu to use.
 	-s species - species from repository: /lab/repo/resources/star.
 	-se - single-end reads (default: paired-end)
-
-Runs STAR using the trimmed files from sampleID/trim. Output is stored
-in sampleID/star. 
 </pre>
+
+Runs STAR using the trimmed files from sampleID/trim. Output is stored in sampleID/star. 

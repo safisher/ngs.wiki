@@ -18,6 +18,6 @@ Options:
 	-p numProc - number of cpu to use
 	-s species - species from repository: /lab/repo/resources/bowtie
 	-se - single-end reads (default: paired-end)
+</pre>
 
-Run bowtie on the original, untrimmed data (ie sampleID/orig). Output
-is placed in the directory sampleID/bowtie.  </pre>
+Run bowtie on the original, untrimmed data (ie sampleID/orig). Output is placed in the directory sampleID/bowtie.

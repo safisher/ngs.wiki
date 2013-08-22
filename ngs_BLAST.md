@@ -17,11 +17,11 @@ Requires:
 Options:
 	-p numProc - number of cpu to use
 	-s species - expected species
+</pre>
 
-Run blast on 5000 reads randomly sampled from
-orig/unaligned_1.fq. Blast paramters used are 'num_descriptions: 10
-num_alignments: 10 word_size: 15 gapopen: 3 gapextend: 1 evalue:
-1e-15'. The output is put in a directory called 'blast'. The
-speciesCounts.txt file contains number of reads mapping to each
-species (mouse, rat, human, bacteria, fly, zebra fish, yeast).
+Run blast on 5000 reads randomly sampled from orig/unaligned_1.fq. The output is put in a directory called 'blast'. The speciesCounts.txt file contains number of reads mapping to each species (mouse, rat, human, bacteria, fly, zebra fish, yeast).
+
+Blast paramters used:
+<pre>
+num_descriptions: 10 num_alignments: 10 word_size: 15 gapopen: 3 gapextend: 1 evalue: 1e-15
 </pre>

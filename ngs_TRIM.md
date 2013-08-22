@@ -24,7 +24,7 @@ Options:
 
 Trimmed data is placed in 'sampleID/trim'. The contaminants file that was used is copied into the trim directory for future reference.
 
-The TRIM module uses the trimReads.py program to perform the trimming. trimReads.py is available from GitHub and is fully documented separately. Since the running of trimReads.py is handled by the TRIM module, the user only needs to be aware of the formatting of the contaminants file and the ordering of the trimming.
+The TRIM module uses the trimReads.py program to perform the trimming. trimReads.py is available from GitHub. Since the running of trimReads.py is handled by the TRIM module, the user only needs to be aware of the formatting of the contaminants file and the ordering of the trimming.
 
 ---
 

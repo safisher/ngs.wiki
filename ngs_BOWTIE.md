@@ -7,7 +7,8 @@ Usage:
 	ngs.sh bowtie -p numProc -s species [-se] sampleID
 Input:
 	sampleID/orig/unaligned_1.fq
-	sampleID/orig/unaligned_2.fq (paired-end reads)Output:
+	sampleID/orig/unaligned_2.fq (paired-end reads)
+Output:
 	sampleID/bowtie/bowtie-sorted.bam
 	sampleID/bowtie/stats.txt
 Requires:

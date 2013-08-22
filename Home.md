@@ -47,7 +47,6 @@ The INIT and RSYNC modules are used to pull data into the pipeline and move data
 					analyzed - the output files from this pipeline. 
 		4. Raw and Analyzed directories contain a subdirectory for each sample. The sample IDs should be used to name the respective subdirectories.
 
-![Repository Structure Image](http://kim.bio.upenn.edu/~fisher/repo2013.png)
 
 ***
 

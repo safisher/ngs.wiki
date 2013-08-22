@@ -4,23 +4,23 @@ ngs is designed to automate the processing of next generation sequencing data. T
 
 Current modules:
 
-		[[HELP|ngs_HELP]]: expanded help for other modules
-		[[INIT|ngs_INIT]]: prepare read file(s) for processing
-		FASTQC: run FastQC
-		BLAST: run blast on randomly sampled subset of reads
-		BOWTIE: run bowtie on untrimmed reads
-		TRIM: trim adapter and poly-A/T contamination
-		RUMALIGN: run RUM on trimmed reads
-		RUMSTATUS: get status of RUM run
-		POST: clean up RUM and trimmed data
-		BLASTDB: create blast database from reads
-		HTSEQ: run HTSeq on unique mappers from RUM
-		RSYNC: copy data to analyzed directory
-		[[STAR|ngs_STAR]]: run STAR on trimmed reads
-		STATS: print stats from blast, trimming and STAR
-		PIPELINE: run full pipeline
-		VERSION: print version information
-		TEMPLATE: this is an empty module that can be used as an example to build new modules
+* [[HELP|ngs_HELP]]: expanded help for other modules
+* [[INIT|ngs_INIT]]: prepare read file(s) for processing
+* [[FASTQC|ngs_FASTQC]]: run FastQC
+* [[BLAST|ngs_BLAST]]: run blast on randomly sampled subset of reads
+* [[BOWTIE|ngs_BOWTIE]]: run bowtie on untrimmed reads
+* [[TRIM|ngs_TRIM]]: trim adapter and poly-A/T contamination
+* [[RUMALIGN|ngs_RUMALIGN]]: run RUM on trimmed reads
+* [[RUMSTATUS|ngs_RUMSTATUS]]: get status of RUM run
+* [[POST|ngs_POST]]: clean up RUM and trimmed data
+* [[BLASTDB|ngs_BLASTDB]]: create blast database from reads
+* [[HTSEQ|ngs_HTSEQ]]: run HTSeq on unique mappers from RUM
+* [[RSYNC|ngs_RSYNC]]: copy data to analyzed directory
+* [[STAR|ngs_STAR]]: run STAR on trimmed reads
+* [[STATS|ngs_STATS]]: print stats from blast, trimming and STAR
+* [[PIPELINE|ngs_PIPELINE]]: run full pipeline
+* [[VERSION|ngs_VERSION]]: print version information
+* TEMPLATE: this is an empty module that can be used as an example to build new modules
 
 Modules can be run on their own, although modules may depend on the output from other modules. For example, the INIT module places the raw read files in a directory called 'orig'. The TRIM module, by default, uses the read files from the 'orig' directory and places the trimmed read files in a directory called 'trim'. The STAR module uses the reads from the 'trim' directory and hence is expected to run after TRIM. 
 

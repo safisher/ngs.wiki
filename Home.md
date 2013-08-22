@@ -49,8 +49,14 @@ The INIT and RSYNC modules are used to pull data into the pipeline and move data
 
 ### Additional Documentation
 
-#### [[Ancillary Files|Ancillary]]
-#### [[Notes and Requirements|Notes]]
+#### Ancillary Files
+
+The Ancillary directory contains files that are not required by any modules provided herein although thay may be helpful to prepare files for use with the pipeline and/or process files after pipeline processing.
+
+#### Notes and Requirements
+
+Only tested on Linux OS. Will likely work on a Mac. May work on Windows with Cygwin.
+
 #### [[To Do|ToDo]]
 
 ***

@@ -14,17 +14,15 @@ Output:
 	sampleID/trim/stats.txt
 	sampleID/trim/contaminants.fa (contaminants file)
 Requires:
-	trimReads.py
-	FastQC (if fastqc command previously run)
+	trimReads.py ( https://github.com/safisher/ngs ) 
 Options:
 	-i inputDir - location of source files (default: orig).
 	-c contaminantsFile - file containing contaminants to be trimmed (default: /lab/repo/resources/trim/contaminants.fa).
 	-m minLen - Minimum size of trimmed read. If trimmed beyond minLen, then read is discarded. If read is paired then read is replaced with N's, unless both reads in pair are smaller than minLen in which case the pair is discarded. (default: 20).
 	-se - single-end reads (default: paired-end)
+</pre>
 
-Runs trimReads.py to trim data. Trimmed data is placed in
-'sampleID/trim'. The contaminants file that was used is copied into
-the trim directory for future reference.  </pre>
+Runs trimReads.py to trim data. Trimmed data is placed in 'sampleID/trim'. The contaminants file that was used is copied into the trim directory for future reference.
 
 The TRIM module uses the trimReads.py program to perform the trimming. trimReads.py is available from GitHub and is fully documented separately. Since the running of trimReads.py is handled by the TRIM module, the user only needs to be aware of the formatting of the contaminants file and the ordering of the trimming.
 

@@ -26,17 +26,23 @@ Using the ngs.sh script, modules can be run on their own, although modules may d
 
 The PIPELINE module is effectively a meta-module and runs the following modules: init, fastqc, blast, trim, star, post, blastdb, htseq, rsync
 
-The expanded help for each module documents the input files, output files, and required programs needed for that module to function. To view the expanded help for a module use the HELP command. For example to get help on the BLAST module: 
+*** 
+
+### Installation and Running
+
+To install the pipeline, download the files from GitHub and place them in a directory that is in your executable PATH. Make sure ngs.sh isj executable. Also make sure you have the required additional programs installed.
+
+The ngs.sh script is the master script. You use this script to run each of the modules. For example, you can run the HELP module to get expanded help on other modules; documenting the input files, output files, and required programs needed for that module to function. The following command would display documentation on the BLAST module: 
 <pre>
 ngs.sh help blast
 </pre>
 
-To run a particular module, use the ngs.sh command. The following command would run the INIT module, pulling gzip compressed fastq read files from the directory '/lab/repo/E.43/raw/mySample'. The fastq file(s) containing the first reads is expected to have 'R1' in the file name(s). The second read fastq file(s) must have a 'R2' in the file name(s).
+You can either run the modules manually or all at once with the PIPELINE module. To start off manually, you would probably want to run the INIT module, copying the raw fastq files out of your data repository and into a subdirectory for processing. The following command would run the INIT module uncompressing (ungzip) the fastq read files from the directory '/lab/repo/E.43/raw/mySample'. The fastq file(s) containing the first reads is expected to have 'R1' in the file name(s). The second read fastq file(s) must have a 'R2' in the file name(s). The uncompressed files would be put in the subdirectcory './sampleID/orig'. This subdirectory will be created, if necessary.
 <pre>
 ngs.sh init -i /lab/repo/E.43/raw mySample  (NOTE: there is a space between 'raw' and 'mySample')
 </pre>
 
-To PIPELINE module is also run using the ngs.sh command. The following command would run the PIPELINE module using fastq files from '/lab/repo/E.51/raw/mySample'. When the pipeline is complete the generated files (alignment files, trimmed read files, etc) would be copied to '/lab/repo/E.51/analyzed/mySample'.
+As with the other modules, the PIPELINE module is also run using the ngs.sh command. The following command would run the PIPELINE module using fastq files from '/lab/repo/E.51/raw/mySample'. When the pipeline is complete the generated files (ie alignment files, trimmed read files, etc) would be copied to '/lab/repo/E.51/analyzed/mySample'.
 <pre>
 ngs.sh pipeline -i /lab/repo/E.51/raw -o /lab/repo/E.51/analyzed -p 8 -s mm10 mySample
 </pre>

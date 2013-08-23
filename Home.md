@@ -30,7 +30,7 @@ The PIPELINE module is effectively a meta-module and runs the following modules:
 
 ### Installation and Running
 
-To install the pipeline, download the files from GitHub and place them in a directory that is in your executable PATH. Make sure ngs.sh isj executable. Also make sure you have the required additional programs installed.
+To install the pipeline, just download the files from GitHub and place them in a directory that is in your executable PATH. Make sure ngs.sh is executable. Also be sure you have the required additional programs installed.
 
 The ngs.sh script is the master script. You use this script to run each of the modules. For example, you can run the HELP module to get expanded help on other modules; documenting the input files, output files, and required programs needed for that module to function. The following command would display documentation on the BLAST module: 
 <pre>
@@ -49,7 +49,17 @@ ngs.sh pipeline -i /lab/repo/E.51/raw -o /lab/repo/E.51/analyzed -p 8 -s mm10 my
 
 ***
 
-### Resource Locations
+### Requirements
+
+#### System
+
+* Only tested on Linux OS. Will likely work on a Mac. May work on Windows with Cygwin. System specs are dictated by the aligner used.
+
+#### Required Programs
+
+* The TRIM module requires Python 2.7 or later.
+
+#### Resource Locations
 
 The pipeline requires various genome and transcriptome library files. The location of these library files is currently hardcoded in the ngs.sh script. These library locations may need to be adjusted for your environment.
 
@@ -68,14 +78,11 @@ The pipeline requires various genome and transcriptome library files. The locati
 
 #### [[Data Repository|DataRepo]]
 
+When lots of sequencing runs are being managed and processed, the process of storing the data gets complicated. Here we outline a simple scheme for storing NGS data that works well with this NGS pipeline.
+
 #### Ancillary Files
 
 The Ancillary directory contains files that are not required by any modules provided herein although thay may be helpful to prepare files for use with the pipeline and/or process files after pipeline processing.
-
-#### Notes and Requirements
-
-* Only tested on Linux OS. Will likely work on a Mac. May work on Windows with Cygwin.
-* The TRIM module requires Python 2.7 or later.
 
 #### [[To Do|ToDo]]
 

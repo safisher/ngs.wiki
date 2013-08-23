@@ -67,7 +67,9 @@ ngs.sh pipeline -i /lab/repo/E.51/raw -o /lab/repo/E.51/analyzed -p 8 -s mm10 my
 * HTSEQ -	HTSeq ( http://www-huber.embl.de/users/anders/HTSeq/ )
 * HTSEQ -	runHTSeq.py ( https://github.com/safisher/ngs )
 * RUMALIGN -	RUM ( http://cbil.upenn.edu/RUM )
+* RUMALIGN -	samtools ( http://samtools.sourceforge.net/ )
 * STAR -	STAR ( http://code.google.com/p/rna-star )
+* STAR -	samtools ( http://samtools.sourceforge.net/ )
 * TRIM -	trimReads.py (requires Python 2.7 or later) ( https://github.com/safisher/ngs )
 
 #### Resource Locations

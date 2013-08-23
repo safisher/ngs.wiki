@@ -13,6 +13,7 @@ Output:
 	sampleID/star/STAR_Unique.bam (uniquely aligned reads)
 Requires:
 	STAR ( http://code.google.com/p/rna-star )
+	samtools ( http://samtools.sourceforge.net/ )
 Options:
 	-i inputDir - location of source files (default: trim).
 	-p numProc - number of cpu to use.
@@ -21,3 +22,5 @@ Options:
 </pre>
 
 Runs STAR using the trimmed files from sampleID/trim. Output is stored in sampleID/star. 
+
+STAR options used: --genomeLoad LoadAndRemove --outReadsUnmapped Fastx

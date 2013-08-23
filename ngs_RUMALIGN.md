@@ -13,6 +13,7 @@ Output:
 	sampleID/rum.trim/RUM_Unique.bam (uniquely aligned reads)
 Requires:
 	RUM ( http://cbil.upenn.edu/RUM )
+	samtools ( http://samtools.sourceforge.net/ )
 Options:
 	-i inputDir - location of source files (default: trim).
 	-p numProc - number of cpu to use.
@@ -20,4 +21,4 @@ Options:
 	-se - single-end reads (default: paired-end)
 </pre>
 
-Runs RUM using the trimmed files from sampleID/trim. Output is stored in sampleID/rum.trim directory.
+Runs RUM using the trimmed files from sampleID/trim. Output is stored in sampleID/rum.trim directory. No non-default options are specified for RUM.

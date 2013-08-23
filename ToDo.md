@@ -6,7 +6,7 @@
    * make journal output optional
    * add argument for setting of journal file
    * make DEBUG an argument
-   * allow for setting of ngs.sh parameters via environment variables: debug, journal file, repo resource directory, executable locations, src and analyzed directories.
+   * allow for setting of ngs.sh parameters via environment variables: debug, journal file, repo resource directory, and executable locations.
    * Need to version each module.
    * Integrate annotateGeneCnts.py into HTSEQ
    * remove trailing '/' from sample ID, if present

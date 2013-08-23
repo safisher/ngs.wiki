@@ -30,7 +30,7 @@ The PIPELINE module is effectively a meta-module and runs the following modules:
 
 ### Installation and Running
 
-To install the pipeline, just download the files from GitHub and place them in a directory that is in your executable PATH. Make sure ngs.sh is executable. Also be sure you have the required additional programs installed.
+To install the pipeline, just download the files from GitHub and place them in a directory that is in your executable PATH. Make sure ngs.sh and the *.py files are executable. Also be sure you have the required additional programs installed.
 
 The ngs.sh script is the master script. You use this script to run each of the modules. For example, you can run the HELP module to get expanded help on other modules; documenting the input files, output files, and required programs needed for that module to function. The following command would display documentation on the BLAST module: 
 <pre>

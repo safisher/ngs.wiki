@@ -72,7 +72,7 @@ ngs.sh pipeline -i /lab/repo/E.51/raw -o /lab/repo/E.51/analyzed -p 8 -s mm10 my
 
 #### Resource Locations
 
-The pipeline requires various genome and transcriptome library files. The location of these library files is currently hardcoded in the ngs.sh script. These library locations may need to be adjusted for your environment. If a module is not used, then that library is not required. For example, if the user only plans to run STAR, skipping Bowtie, RUM, and HTSeq, then only the STAR library files are required. 
+The pipeline requires various genome and transcriptome library files. **The location of these library files is currently hardcoded in the ngs.sh script.** These library locations may need to be adjusted for your environment. If a module is not used, then that library is not required. For example, if the user only plans to run STAR, skipping Bowtie, RUM, and HTSeq, then only the STAR library files are required. 
 
 * **BOWTIE_REPO = /lab/repo/resources/bowtie**
     - Location of the Bowtie databases.
@@ -88,11 +88,9 @@ The pipeline requires various genome and transcriptome library files. The locati
 ### Additional Documentation
 
 #### [[Data Repository|DataRepo]]
-
-When lots of sequencing runs are being managed and processed, the process of storing the data gets complicated. Here we outline a simple scheme for storing NGS data that works well with this NGS pipeline.
+When lots of sequencing runs are being managed and processed, the process of storing the data gets complicated. [[Data Repository|DataRepo]]  outlines a simple scheme for storing NGS data that works well with this NGS pipeline.
 
 #### Ancillary Files
-
 The Ancillary directory contains files that are not required by any modules provided herein although thay may be helpful to prepare files for use with the pipeline and/or process files after pipeline processing.
 
 #### [[To Do|ToDo]]

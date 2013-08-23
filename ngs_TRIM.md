@@ -14,7 +14,8 @@ Output:
 	sampleID/trim/stats.txt
 	sampleID/trim/contaminants.fa (contaminants file)
 Requires:
-	trimReads.py ( https://github.com/safisher/ngs ) 
+	trimReads.py ( https://github.com/safisher/ngs )
+    Python version 2.7 or later
 Options:
 	-i inputDir - location of source files (default: orig).
 	-c contaminantsFile - file containing contaminants to be trimmed (default: /lab/repo/resources/trim/contaminants.fa).

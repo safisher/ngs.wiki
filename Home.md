@@ -9,7 +9,7 @@ Current modules:
 * [[FASTQC|ngs_FASTQC]]: run FastQC
 * [[BLAST|ngs_BLAST]]: run blast on randomly sampled subset of reads
 * [[BOWTIE|ngs_BOWTIE]]: run bowtie on untrimmed reads
-* [[TRIM|ngs_TRIM]]: trim adapter and poly-A/T contamination
+* [[TRIM|ngs_TRIM]]: trim adapter and poly-A/T contamination (requires Python 2.7 or later)
 * [[RUMALIGN|ngs_RUMALIGN]]: run RUM on trimmed reads
 * [[RUMSTATUS|ngs_RUMSTATUS]]: get status of RUM run
 * [[POST|ngs_POST]]: clean up RUM and trimmed data
@@ -30,24 +30,24 @@ The expanded help for each module documents the input files, output files, and r
 
 ***
 
-### Data Repository Structure
+### Resource Locations
 
-The INIT and RSYNC modules are used to pull data into the pipeline and move data out of the pipeline. The pipeline can be used without these modules and the usefulness of these modules will depend on how the user stores NGS data. One scheme for storing data in a repository is as follows:
+The pipeline requires various genome and transcriptome library files. The location of these library files is currently hardcoded in the ngs.sh script. These library locations may need to be adjusted for your environment.
 
-* Each NGS run is considered an experiment (ie all lanes in an Illumina flow cell)
-* Each experiment is uniquely labeled and put in its own directory
-* Experiment directories contain the following subdirectories: 
-    - src: any 'source' data supplied by the sequencing center. This might include BCL files or Casava configuration files. This directory is not used by the pipeline.
-    - raw: the fastq files, typically compressed and often split into multiple smaller files, as provided by the sequencing center. 
-    - info: any sequencing files that don't fit into the other directories; for example, bioanalyzer traces. This directory is not used by the pipeline.
-    - analyzed: the output files from this pipeline. 
-* Raw and Analyzed directories contain a subdirectory for each sample. The sample IDs should be used to name the respective subdirectories.
-
-![Repository Structure Image](http://kim.bio.upenn.edu/~fisher/repo2013.png)
+* **BOWTIE_REPO = /lab/repo/resources/bowtie**
+    - Location of the Bowtie databases.
+* **RUM_REPO = /lab/repo/resources/rum2**
+    - Location of the RUM (version 2) databases.
+* **STAR_REPO = /lab/repo/resources/star**
+    - Location of the STAR databases.
+* **HTSEQ_REPO = /lab/repo/resources/htseq**
+    - Location of the HTSeq databases.
 
 ***
 
 ### Additional Documentation
+
+#### [[Data Repository|DataRepo]]
 
 #### Ancillary Files
 
@@ -55,7 +55,8 @@ The Ancillary directory contains files that are not required by any modules prov
 
 #### Notes and Requirements
 
-Only tested on Linux OS. Will likely work on a Mac. May work on Windows with Cygwin.
+* Only tested on Linux OS. Will likely work on a Mac. May work on Windows with Cygwin.
+* The TRIM module requires Python 2.7 or later.
 
 #### [[To Do|ToDo]]
 

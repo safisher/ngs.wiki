@@ -72,6 +72,8 @@ ngs.sh pipeline -i /lab/repo/E.51/raw -o /lab/repo/E.51/analyzed -p 8 -s mm10 my
 * STAR -	samtools ( http://samtools.sourceforge.net/ )
 * TRIM -	trimReads.py (requires Python 2.7 or later) ( https://github.com/safisher/ngs )
 
+Note that the Python scripts included here are hardcoded to use /usr/bin/Python. If Python is not installed in /usr/bin, then these files will need to be updated to point to the appropriate Python. Similarly if /usr/bin/Python is older than 2.7, trimReads.py will need to be updated to point to a newer version of Python.
+
 #### Resource Locations
 
 The pipeline requires various genome and transcriptome library files. **The location of these library files is currently hardcoded in the ngs.sh script.** These library locations may need to be adjusted for your environment. If a module is not used, then that library is not required. For example, if the user only plans to run STAR, skipping Bowtie, RUM, and HTSeq, then only the STAR library files are required. 

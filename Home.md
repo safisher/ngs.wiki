@@ -57,7 +57,25 @@ ngs.sh pipeline -i /lab/repo/E.51/raw -o /lab/repo/E.51/analyzed -p 8 -s mm10 my
 
 #### Required Programs
 
-* The TRIM module requires Python 2.7 or later.
+* BLAST -	blastn ( ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/ )
+* BLAST -	randomSample.py ( https://github.com/safisher/ngs )
+* BLAST -	parseBlast.py ( https://github.com/safisher/ngs )
+
+* BLASTDB -	makeblastdb ( ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/ )
+
+* BOWTIE -	bowtie ( http://bowtie-bio.sourceforge.net/index.shtml )
+* BOWTIE -	samtools ( http://samtools.sourceforge.net/ )
+
+* FASTQC -	FastQC ( http://www.bioinformatics.babraham.ac.uk/projects/fastqc/ )
+
+* HTSEQ -	HTSeq ( http://www-huber.embl.de/users/anders/HTSeq/ )
+* HTSEQ -	runHTSeq.py ( https://github.com/safisher/ngs )
+
+* RUMALIGN -	RUM ( http://cbil.upenn.edu/RUM )
+
+* STAR -	STAR ( http://code.google.com/p/rna-star )
+
+* TRIM -	trimReads.py ( https://github.com/safisher/ngs ); trimReads.py requires Python 2.7 or later
 
 #### Resource Locations
 

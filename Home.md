@@ -17,7 +17,7 @@ Current modules:
 * [[HTSEQ|ngs_HTSEQ]]: run HTSeq on unique mappers from RUM
 * [[RSYNC|ngs_RSYNC]]: copy data to analyzed directory
 * [[STAR|ngs_STAR]]: run STAR on trimmed reads
-* [[STATS|ngs_STATS]]: print stats from blast, trimming and RUM (soon to be updated to STAR)
+* [[STATS|ngs_STATS]]: print stats from blast, trimming and STAR
 * [[PIPELINE|ngs_PIPELINE]]: run full pipeline
 * [[VERSION|ngs_VERSION]]: print version information
 * TEMPLATE: this is an empty module that can be used as an example to build new modules

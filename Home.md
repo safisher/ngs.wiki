@@ -97,9 +97,6 @@ When lots of sequencing runs are being managed and processed, the process of sto
 #### Ancillary Files
 The Ancillary directory contains files that are not required by any modules provided herein although thay may be helpful to prepare files for use with the pipeline and/or process files after pipeline processing.
 
-#### [[To Do|ToDo]]
-There's always something to be done...
-
 ***
 
 ### No Warranty

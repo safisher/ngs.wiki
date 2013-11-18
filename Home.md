@@ -55,7 +55,7 @@ ngs.sh pipeline -i /lab/repo/E.51/raw -o /lab/repo/E.51/analyzed -p 8 -s mm10 my
 
 * Only tested on Linux OS. Will likely work on a Mac. May work on Windows with Cygwin. System specs are dictated by the aligner used.
 
-#### Required Programs
+#### Programs Required by Module
 
 * BLAST -	blastn ( ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/ )
 * BLAST -	randomSample.py ( https://github.com/safisher/ngs )

@@ -16,6 +16,6 @@ Options:
 	-se - single-end reads (default: paired-end)
 </pre>
 
-By default this expects the directory './raw/sampleID' that contains the demultiplexed reads, for the sample called sampleID. The demultiplexed reads need to be gzipped. The files containing the first reads need to include '_R1_' in their filenames and the second read files need to contain '_R2_' in the filenames. If inputDir is used then the read files are expected to reside in 'inputDir/sampleID'. 
+By default this expects the directory './raw/sampleID' that contains the demultiplexed reads, for the sample called sampleID. The demultiplexed reads need to be gzipped. The files containing the first reads need to include '\_R1\_' in their filenames and the second read files need to contain '\_R2\_' in the filenames (note the placement of the underscores). If inputDir is used then the read files are expected to reside in 'inputDir/sampleID'. 
 
 This will uncompress the raw files and place them in the directory './sampleID/orig'. Output files are named 'unaligned_1.fq' (first reads) and 'unaligned_2.fq' (second reads). Only unaligned_1.fq will be generated in the case of single-end reads.

@@ -21,6 +21,6 @@ Options:
 	-se - single-end reads (default: paired-end)
 </pre>
 
-Runs STAR using the trimmed files from sampleID/trim. Output is stored in sampleID/star. 
+Runs STAR using the trimmed files from sampleID/trim. Output is stored in sampleID/star. STAR is run on a single machine using numProc number of cores on that machine. Depending on the size of the genome, it is recommended that the machine have at least 32 GB RAM.
 
 STAR options used: --genomeLoad LoadAndRemove --outReadsUnmapped Fastx

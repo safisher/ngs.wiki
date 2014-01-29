@@ -12,7 +12,7 @@ Output:
 	sampleID/htseq/sampleID.htseq.log.txt
 	sampleID/htseq/sampleID.htseq.err.txt
 Requires:
-	HTSeq ( http://www-huber.embl.de/users/anders/HTSeq/ )
+	HTSeq ( http://www-huber.embl.de/users/anders/HTSeq/ ). Note that HTSeq requires Pysam and NumPy.
 	runHTSeq.py ( https://github.com/safisher/ngs )
 Options:
 	-i inputDir - location of source file (default: star).

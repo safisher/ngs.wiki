@@ -4,7 +4,7 @@ Align reads using Bowtie.
 
 <pre>
 Usage:
-	ngs.sh bowtie [-i inputDir] -v mismatches -m maxMulti -ins insertSize -p numProc -s species [-se] sampleID
+	ngs.sh bowtie [-i inputDir] [-v mismatches] [-m maxMulti] [-ins insertSize] -p numProc -s species [-se] sampleID
 Input:
 	sampleID/inputDir/unaligned_1.fq
 	sampleID/inputDir/unaligned_2.fq (paired-end reads)

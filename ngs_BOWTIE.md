@@ -1,23 +1,28 @@
 ## Module: BOWTIE
 
-Align untrimmed reads using Bowtie.
+Align reads using Bowtie.
 
 <pre>
 Usage:
-	ngs.sh bowtie -p numProc -s species [-se] sampleID
+	ngs.sh bowtie [-i inputDir] -v mismatches -m maxMulti -ins insertSize -p numProc -s species [-se] sampleID
 Input:
-	sampleID/orig/unaligned_1.fq
-	sampleID/orig/unaligned_2.fq (paired-end reads)
+	sampleID/inputDir/unaligned_1.fq
+	sampleID/inputDir/unaligned_2.fq (paired-end reads)
 Output:
-	sampleID/bowtie/bowtie-sorted.bam
-	sampleID/bowtie/stats.txt
+	sampleID/bowtie/sampleID.sorted.bam
+	sampleID/bowtie/sampleID.suppressed.sorted.bam
+	sampleID/bowtie/sampleID.stats.txt
 Requires:
 	bowtie ( http://bowtie-bio.sourceforge.net/index.shtml )
 	samtools ( http://samtools.sourceforge.net/ )
 Options:
+	-i inputDir - directory with unaligned reads (default: trim)
+	-v mismatches - maximum mismatches allowed per read length (default: 3)
+	-m maxMulti - suppress all alignments if > m alignments (default: 1)
+	-ins insertSize - insert size for PE alignment (default: 350bp)
 	-p numProc - number of cpu to use
 	-s species - species from repository: /lab/repo/resources/bowtie
 	-se - single-end reads (default: paired-end)
 </pre>
 
-Run bowtie on the original, untrimmed data (ie sampleID/orig). Output is placed in the directory sampleID/bowtie.
+Run bowtie on the unaligned reads (ie sampleID/inputDir). The arguments used assume Bowtie version 1. Output is placed in the directory sampleID/bowtie. Multimapping reads that exceed the maxMulti count are output to the sampleID.suppressed.sorted.bam file (ie the -max flag is used to direct the reads to this file).

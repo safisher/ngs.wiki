@@ -1,10 +1,10 @@
 ## Module: PIPELINE
 
-This module will run a single dataset through the various analysis modules. The modules used are currently hardcoded in the ngs_PIPELINE.sh file.
+This module will run a single dataset through the various analysis modules, depending on the selected data type (RNASeq or WGS). The modules used are hardcoded in the ngs_PIPELINE.sh file.
 
 <pre>
 Usage:
-	ngs.sh pipeline [-i inputDir] [-o outputDir] -p numProc -s species [-se] sampleID
+	ngs.sh pipeline [-i inputDir] [-o outputDir] [-t RNASeq | WGS] -p numProc -s species [-se] sampleID
 Input:
 	see individual commands
 Output:
@@ -14,9 +14,10 @@ Requires:
 OPTIONS:
 	-i - parent directory containing subdirectory with compressed fastq files (default: ./raw). This is the parent directory of the sample-specific directory. The sampleID will be used to complete the directory path (ie inputDir/sampleID).
 	-o - directory containing subdirectory with analysis files (default: ./analyzed). This is the parent directory of the sample-specific directory. The sampleID will be used to complete the directory path (ie outputDir/sampleID).
+	-t type - RNASeq or WGS (Whole Genome Sequencing) (default: RNASeq).
 	-p numProc - number of cpu to use.
 	-s species - species from repository: /lab/repo/resources.
 	-se - single-end reads (default: paired-end)
 </pre>
 
-This will run init, fastqc, blast, trim, star, post, htseq, blastdb, and rsync. See individual modules for documentation.
+This will process sequencing data using either an RNASeq or WGS (Whole Genome Sequencing) pipeline. For RNASeq the modules used are: init, fastqc, blast, trim, star, post, htseq, blastdb, and rsync. For WGS the modules used are: init, fastqc, blast, trim, bowtie, SPAdes, post, and rsync. See individual modules for documentation.

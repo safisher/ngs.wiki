@@ -8,15 +8,17 @@ Current modules:
 * [[INIT|ngs_INIT]]: prepare read file(s) for processing
 * [[FASTQC|ngs_FASTQC]]: run FastQC
 * [[BLAST|ngs_BLAST]]: run blast on randomly sampled subset of reads
-* [[BOWTIE|ngs_BOWTIE]]: run bowtie on untrimmed reads
 * [[TRIM|ngs_TRIM]]: trim adapter and poly-A/T contamination (requires Python 2.7 or later)
 * [[RUMALIGN|ngs_RUMALIGN]]: run RUM on trimmed reads
 * [[RUMSTATUS|ngs_RUMSTATUS]]: get status of RUM run
-* [[POST|ngs_POST]]: clean up RUM and trimmed data
-* [[BLASTDB|ngs_BLASTDB]]: create blast database from reads
-* [[HTSEQ|ngs_HTSEQ]]: run HTSeq on unique mappers from RUM
-* [[RSYNC|ngs_RSYNC]]: copy data to analyzed directory
 * [[STAR|ngs_STAR]]: run STAR on trimmed reads
+* [[BOWTIE|ngs_BOWTIE]]: run bowtie on trimmed reads
+* [[SNP|ngs_SNP]]: perform SNP calling on bowtie BAM file
+* [[SPAdes|ngs_SPAdes]]: run SPAdes on trimmed reads
+* [[HTSEQ|ngs_HTSEQ]]: run HTSeq on unique mappers from RUM
+* [[POST|ngs_POST]]: clean up trimmed data
+* [[BLASTDB|ngs_BLASTDB]]: create blast database from reads
+* [[RSYNC|ngs_RSYNC]]: copy data to analyzed directory
 * [[STATS|ngs_STATS]]: print stats from blast, trimming and STAR
 * [[PIPELINE|ngs_PIPELINE]]: run full pipeline
 * [[VERSION|ngs_VERSION]]: print version information

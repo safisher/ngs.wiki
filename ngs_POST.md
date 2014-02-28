@@ -1,6 +1,6 @@
 ## Module: POST
 
-This module will compress the reads files output from the TRIM module.
+This module will compress all fastq files in the specified directory.
 
 <pre>
 Usage:
@@ -11,7 +11,9 @@ Input:
 Output:
 	sampleID/INPUTDIR/unaligned_1.fq.gz
 	sampleID/INPUTDIR/unaligned_2.fq.gz (paired-end reads)
+Options:
+	-i - directory containing fastq files to be compressed with gzip (default: sampleID/trim).
 </pre>
 
-Compresses trim files.
+Compresses all files that end with 'fq'. For example the unaligned_1.fq file in the trim directory will be compressed with gzip and renamed unaligned_1.fq.gz.
 

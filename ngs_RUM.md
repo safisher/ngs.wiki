@@ -1,16 +1,16 @@
-## Module: RUMALIGN
+## Module: RUM
 
 This module will run the RUM aligner. The RUM alignment program must be installed separately (see Requires below).
 
 <pre>
 Usage:
-	ngs.sh rumalign [-i inputDir] -p numProc -s species [-se] sampleID
+	ngs.sh rum [-i inputDir] -p numProc -s species [-se] sampleID
 Input:
 	sampleID/INPUTDIR/unaligned_1.fq
 	sampleID/INPUTDIR/unaligned_2.fq (paired-end reads)
 Output:
-	sampleID/rum.trim/RUM.bam (all aligned reads)
-	sampleID/rum.trim/RUM_Unique.bam (uniquely aligned reads)
+	sampleID/rum/sampleID.rum.sorted.bam (all aligned reads)
+	sampleID/rum/sampleID.rum.unique.bam (uniquely aligned reads)
 Requires:
 	RUM ( http://cbil.upenn.edu/RUM )
 	samtools ( http://samtools.sourceforge.net/ )
@@ -21,4 +21,4 @@ Options:
 	-se - single-end reads (default: paired-end)
 </pre>
 
-Runs RUM using the trimmed files from sampleID/trim. Output is stored in sampleID/rum.trim directory. No non-default options are specified for RUM.
+Runs RUM using the trimmed files from sampleID/trim. Output is stored in sampleID/rum directory. No non-default options are specified for RUM.

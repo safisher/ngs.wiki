@@ -9,7 +9,7 @@ Current modules:
 * [[FASTQC|ngs_FASTQC]]: run FastQC
 * [[BLAST|ngs_BLAST]]: run blast on randomly sampled subset of reads
 * [[TRIM|ngs_TRIM]]: trim adapter and poly-A/T contamination (requires Python 2.7 or later)
-* [[RUMALIGN|ngs_RUMALIGN]]: run RUM on trimmed reads
+* [[RUM|ngs_RUM]]: run RUM on trimmed reads
 * [[RUMSTATUS|ngs_RUMSTATUS]]: get status of RUM run
 * [[STAR|ngs_STAR]]: run STAR on trimmed reads
 * [[BOWTIE|ngs_BOWTIE]]: run bowtie on trimmed reads
@@ -68,8 +68,8 @@ ngs.sh pipeline -i /lab/repo/E.51/raw -o /lab/repo/E.51/analyzed -p 8 -s mm10 my
 * FASTQC -	FastQC ( http://www.bioinformatics.babraham.ac.uk/projects/fastqc/ )
 * HTSEQ -	HTSeq ( http://www-huber.embl.de/users/anders/HTSeq/ )
 * HTSEQ -	runHTSeq.py ( https://github.com/safisher/ngs )
-* RUMALIGN -	RUM ( http://cbil.upenn.edu/RUM )
-* RUMALIGN -	samtools ( http://samtools.sourceforge.net/ )
+* RUM -	RUM ( http://cbil.upenn.edu/RUM )
+* RUM -	samtools ( http://samtools.sourceforge.net/ )
 * STAR -	STAR ( http://code.google.com/p/rna-star )
 * STAR -	samtools ( http://samtools.sourceforge.net/ )
 * TRIM -	trimReads.py (requires Python 2.7 or later) ( https://github.com/safisher/ngs )

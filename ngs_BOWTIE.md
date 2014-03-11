@@ -19,7 +19,7 @@ Options:
 	-i inputDir - directory with unaligned reads (default: trim)
 	-v mismatches - maximum mismatches allowed per read length (default: 3)
 	-m maxMulti - suppress all alignments if > m alignments (default: 1)
-	-minins minInsertSize - minimum insert size for PE alignment (default: 100bp)
+	-minins minInsertSize - minimum insert size for PE alignment (default: 250bp)
 	-maxins maxInsertSize - maximum insert size for PE alignment (default: 450bp)
 	-p numProc - number of cpu to use
 	-s species - species from repository: /lab/repo/resources/bowtie

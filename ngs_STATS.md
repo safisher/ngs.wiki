@@ -4,17 +4,14 @@ This module will print out the stats from BLAST, TRIM and either STAR or RUM. Th
 
 <pre>
 Usage:
-	ngs.sh stats [-a aligner] sampleID
+	ngs.sh stats [-v] modules sampleID
 
 Input:
-	sampleID/blast/speciesCounts.txt
-	sampleID/trim/stats.txt
-	sampleID/star/Log.final.out (if STAR specified)
-	sampleID/rum/mapping_stats.txt (if RUM specied)
+	module specific
 Output:
 	printing to console
 Options:
-	-a aligner - which aligner log file to parse for stats (default: star). Choices are 'star' or 'rum'.
-</pre>
+	-v - verbose printing of alignment stats (default: off).
+	modules - comma separated, ordered list of modules to include for stats (must not include spaces).
 
-Prints out BLAST, TRIM, and STAR (or RUM) stats. The stats will be tab delimited so they can be copy-pasted into an Excel table. This will not write to the analysis.log file.
+Prints out stats for user-specified list of modules. The stats will be tab delimited so they can be copy-pasted into an Excel table. This will not write to the analysis.log file.

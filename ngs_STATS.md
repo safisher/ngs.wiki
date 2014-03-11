@@ -15,4 +15,4 @@ Options:
 	modules - comma separated, ordered list of modules to include for stats (must not include spaces).
 </pre>
 
-Prints out stats for user-specified list of modules. The stats will be tab delimited so they can be copy-pasted into an Excel table. This will not write to the analysis.log file.
+Prints stats for user-specified list of modules. The stats will be tab delimited so they can be copy-pasted into an Excel table. This will not write to the analysis.log file.

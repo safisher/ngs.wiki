@@ -55,9 +55,11 @@ ngs.sh pipeline -i /lab/repo/E.51/raw -o /lab/repo/E.51/analyzed -p 8 -s mm10 my
 
 #### System
 
-* Only tested on Linux OS. Will likely work on a Mac. May work on Windows with Cygwin. System specs are dictated by the aligner used.
+* Only tested on Linux OS (RHEL 6.x). Will likely work on a Mac. May work on Windows with Cygwin. System specs are dictated by the modules used.
 
-#### Programs Required by Module
+Note that the "-P" flag in grep is used in some cases. This works on RHEL 6.x (ie GNU version of grep). On Mac 10.9 the "-P" flag isn't required (ie BSD version of grep).
+
+#### External Programs Required per Module
 
 * BLAST -	blastn ( ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/ )
 * BLAST -	randomSample.py ( https://github.com/safisher/ngs )

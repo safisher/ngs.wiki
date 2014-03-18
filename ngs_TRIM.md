@@ -11,7 +11,7 @@ Input:
 Output:
 	sampleID/trim/unaligned_1.fq
 	sampleID/trim/unaligned_2.fq (paired-end reads)
-	sampleID/trim/stats.txt
+	sampleID/trim/sampleID.trim.stats.txt
 	sampleID/trim/contaminants.fa (contaminants file)
 Requires:
 	trimReads.py ( https://github.com/safisher/ngs )

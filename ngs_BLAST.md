@@ -1,6 +1,6 @@
 ## Module: BLAST
 
-Randomly samples the raw reads file 5,000 times and then blasts those reads against the neucleotide database. The resulting species mappings are summarized in the file 'speciesCounts.txt'.
+Randomly samples the raw reads file 5,000 times and then blasts those reads against the neucleotide database. The resulting species mappings are summarized in the file 'sampleID.blast.stats.txt'.
 
 <pre>
 Usage:
@@ -9,7 +9,7 @@ Input:
 	sampleID/orig/unaligned_1.fq
 Output:
 	sampleID/blast/blast.txt (blast output)
-	sampleID/blast/speciesCounts.txt (species hit counts)
+	sampleID/blast/sampleID.blast.stats.txt (species hit counts)
 Requires:
 	blastn ( ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/ )
 	randomSample.py ( https://github.com/safisher/ngs )

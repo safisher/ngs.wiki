@@ -96,10 +96,13 @@ The pipeline requires various genome and transcriptome library files. **The loca
 ### Additional Documentation
 
 #### [[Data Repository|DataRepo]]
-When lots of sequencing runs are being managed and processed, the process of storing the data gets complicated. [[Data Repository|DataRepo]]  outlines a simple scheme for storing NGS data that works well with this NGS pipeline.
+When lots of sequencing runs are being managed and processed, the process of storing the data gets complicated. [[Data Repository|DataRepo]] outlines a simple scheme for storing NGS data that works well with this NGS pipeline.
 
 #### Ancillary Files
 The Ancillary directory contains files that are not required by any modules provided herein although thay may be helpful to prepare files for use with the pipeline and/or process files after pipeline processing.
+
+#### Version Tracking
+When a module is run a file is created in the module subdirectory called "sampleID.version". This file is a tab-delimited list containing the external programs used by that module and their respective version numbers. This file also includes the location of the species library used by that module, if relevant. See [[Data Repository|DataRepo]] for an understanding of the expected directory structure.
 
 ***
 
@@ -110,3 +113,9 @@ Unless otherwise noted in the individual applications, the following disclaimer 
 There is no warranty to the extent permitted by applicable law. Except when otherwise stated in writing the copyright holders and/or other parties provide these applications "as is" without warranty of any kind, either expressed or implied, including, but not limited to, the implied warranties of merchantability and fitness for a particular purpose. The entire risk as to the quality and performance of these applications, and data is with you. Should these applications or data prove defective, you assume the cost of all necessary servicing, repair or correction.
 
 In no event unless required by applicable law or agreed to in writing will any copyright holder, or any other party who may modify and/or redistribute these applications as permitted above, be liable to you for damages, including any general, special, incidental or consequential damages arising out of the use or inability to use these applications and data (including but not limited to loss of data or data being rendered inaccurate or losses sustained by you or third parties or a failure of these applications and data to operate with any other programs), even if such holder or other party has been advised of the possibility of such damages.
+
+***
+
+### Credits
+
+The pipeline was developed by <a href="http://kim.bio.upenn.edu/wiki/html/Public/StephenFisher.htm">Stephen Fisher</a> and <a href="http://kim.bio.upenn.edu">Junhyong Kim</a> at the University of Pennsylvania.

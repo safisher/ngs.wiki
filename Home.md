@@ -102,7 +102,7 @@ When lots of sequencing runs are being managed and processed, the process of sto
 The Ancillary directory contains files that are not required by any modules provided herein although thay may be helpful to prepare files for use with the pipeline and/or process files after pipeline processing.
 
 #### Version Tracking
-When a module is run a file is created in the module subdirectory called "sampleID.version". This file is a tab-delimited list containing the external programs used by that module and their respective version numbers. This file also includes the location of the species library used by that module, if relevant. See [[Data Repository|DataRepo]] for an understanding of the expected directory structure.
+When a module is run, a file ("sampleID.version") is created in the module subdirectory. The sampleID.version file is a tab-delimited list containing the external programs used by that module and their respective version numbers. This file also includes the location of the species library used by that module, if relevant. See [[Data Repository|DataRepo]] for an understanding of the expected directory structure.
 
 ***
 
@@ -118,4 +118,4 @@ In no event unless required by applicable law or agreed to in writing will any c
 
 ### Credits
 
-The pipeline was developed by <a href="http://kim.bio.upenn.edu/wiki/html/Public/StephenFisher.htm">Stephen Fisher</a> and <a href="http://kim.bio.upenn.edu">Junhyong Kim</a> at the University of Pennsylvania.
+The pipeline was developed by <a href="http://kim.bio.upenn.edu/wiki/html/Public/StephenFisher.htm">Stephen Fisher</a> and <a href="http://kim.bio.upenn.edu">Junhyong Kim</a> at the University of Pennsylvania. Licensing information can be found in each file or here: <a href="http://kim.bio.upenn.edu/software/LICENSE">http://kim.bio.upenn.edu/software/LICENSE</a>

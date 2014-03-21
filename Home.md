@@ -39,14 +39,14 @@ The ngs.sh script is the master script. You use this script to run each of the m
 ngs.sh help blast
 </pre>
 
-You can either run the modules manually or all at once with the PIPELINE module. To start off manually, you would probably want to run the INIT module, copying the raw fastq files out of your data repository and into a subdirectory for processing. The following command would run the INIT module uncompressing (ungzip) the fastq read files from the directory '/lab/repo/E.43/raw/mySample'. The fastq file(s) containing the first reads is expected to have 'R1' in the file name(s). The second read fastq file(s) must have a 'R2' in the file name(s). The uncompressed files would be put in the subdirectcory './sampleID/orig'. This subdirectory will be created, if necessary.
+You can either run the modules manually or all at once with the PIPELINE module. To start off manually, you would probably want to run the INIT module, copying the raw fastq files out of your data repository and into a subdirectory for processing. The following command would run the INIT module uncompressing (ungzip) the fastq read files from the directory '/lab/repo/E.43/raw/sampleID'. The fastq file(s) containing the first reads is expected to have 'R1' in the file name(s). The second read fastq file(s) must have a 'R2' in the file name(s). The uncompressed files would be put in the subdirectcory './sampleID/orig'. This subdirectory will be created, if necessary.
 <pre>
-ngs.sh init -i /lab/repo/E.43/raw mySample  (NOTE: there is a space between 'raw' and 'mySample')
+ngs.sh init -i /lab/repo/E.43/raw sampleID  (NOTE: there is a space between 'raw' and 'sampleID')
 </pre>
 
-As with the other modules, the PIPELINE module is also run using the ngs.sh command. The following command would run the PIPELINE module using fastq files from '/lab/repo/E.51/raw/mySample'. When the pipeline is complete the generated files (ie alignment files, trimmed read files, etc) would be copied to '/lab/repo/E.51/analyzed/mySample'.
+As with the other modules, the PIPELINE module is also run using the ngs.sh command. The following command would run the PIPELINE module using fastq files from '/lab/repo/E.51/raw/sampleID'. When the pipeline is complete the generated files (ie alignment files, trimmed read files, etc) would be copied to '/lab/repo/E.51/analyzed/sampleID'.
 <pre>
-ngs.sh pipeline -i /lab/repo/E.51/raw -o /lab/repo/E.51/analyzed -p 8 -s mm10 mySample
+ngs.sh pipeline -i /lab/repo/E.51/raw -o /lab/repo/E.51/analyzed -p 8 -s mm10 sampleID
 </pre>
 
 ***
@@ -74,7 +74,7 @@ Note that the "-P" flag in grep is used in some cases. This works on RHEL 6.x (i
 * RUM -	samtools ( http://samtools.sourceforge.net/ )
 * STAR -	STAR ( http://code.google.com/p/rna-star )
 * STAR -	samtools ( http://samtools.sourceforge.net/ )
-* TRIM -	trimReads.py (requires Python 2.7 or later) ( https://github.com/safisher/ngs )
+* TRIM -	trimReads.py (**requires Python 2.7 or later**) ( https://github.com/safisher/ngs )
 
 Note that the Python scripts included here are hardcoded to use /usr/bin/Python. If Python is not installed in /usr/bin, then these files will need to be updated to point to the appropriate Python. Similarly if /usr/bin/Python is older than 2.7, trimReads.py will need to be manually updated to point to a newer version of Python.
 
@@ -103,6 +103,14 @@ The Ancillary directory contains files that are not required by any modules prov
 
 #### Version Tracking
 When a module is run, a file ("sampleID.version") is created in the module subdirectory. The sampleID.version file is a tab-delimited list containing the external programs used by that module and their respective version numbers. This file also includes the location of the species library used by that module, if relevant. See [[Data Repository|DataRepo]] for an understanding of the expected directory structure.
+
+#### Log File
+All commands are copied to a sample-specific log file ("sampleID/analysis.log") with a time stamp. The following awk script can be used to strip out the time stamps and generate a bash script ("sampleID.run.sh") that will reproduce the analysis.
+
+<pre>
+cat sampleID/analysis.log | awk -F\\t '{print $2}' > sampleID.run.sh
+chmod u+x sampleID.run.sh
+</pre>
 
 ***
 

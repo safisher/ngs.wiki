@@ -105,7 +105,7 @@ The Ancillary directory contains files that are not required by any modules prov
 When a module is run, a file ("sampleID.version") is created in the module subdirectory. The sampleID.version file is a tab-delimited list containing the external programs used by that module and their respective version numbers. This file also includes the location of the species library used by that module, if relevant. See [[Data Repository|DataRepo]] for an understanding of the expected directory structure.
 
 #### Log File
-All commands are copied to a sample-specific log file ("sampleID/analysis.log") with a time stamp. The following awk script can be used to strip out the time stamps and generate a bash script ("sampleID.run.sh") that will reproduce the analysis.
+All commands are copied to a sample-specific log file ("sampleID/analysis.log") with time stamps. The following script can be used to strip out the time stamps and generate an executable bash script ("sampleID.run.sh") that will reproduce the analysis.
 
 <pre>
 cat sampleID/analysis.log | awk -F\\t '{print $2}' > sampleID.run.sh

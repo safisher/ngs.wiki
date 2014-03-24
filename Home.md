@@ -105,10 +105,12 @@ The Ancillary directory contains files that are not required by any modules prov
 When a module is run, a file ("sampleID.version") is created in the module subdirectory. The sampleID.version file is a tab-delimited list containing the external programs used by that module and their respective version numbers. This file also includes the location of the species library used by that module, if relevant. See [[Data Repository|DataRepo]] for an understanding of the expected directory structure.
 
 #### Log File
-All commands are copied to a sample-specific log file ("sampleID/analysis.log") with time stamps. The following script can be used to strip out the time stamps and generate an executable bash script ("sampleID.run.sh") that will reproduce the analysis. Note that the STATS module is not logged so that users running the STATS module do not require write permission to the repository.
+All commands are copied to a sample-module-specific log file ("sampleID/log/date_time.module.log"). The name of the log file includes the date and time the module was run as well as the name of the module that was run. For the PIPELINE module, a single log file is generated.
+
+The commands in the log file are included with time stamps. The following script can be used to strip out the time stamps within the log file and convert the log file into an executable bash script ("sampleID.run.sh") that will reproduce the analysis. Note that the STATS module is not logged so that users running the STATS module do not require write permission to the repository.
 
 <pre>
-cat sampleID/analysis.log | awk -F\\t '{print $2}' > sampleID.run.sh
+cat sampleID/myDate_myTime_myModule.log | awk -F\\t '{print $2}' > sampleID.run.sh
 chmod u+x sampleID.run.sh
 </pre>
 

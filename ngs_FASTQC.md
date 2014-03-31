@@ -13,7 +13,7 @@ Requires:
 	FastQC ( http://www.bioinformatics.babraham.ac.uk/projects/fastqc/ )
 Options:
 	-i inputDir - location of source file (default: orig).
-	-i outputDir - location of output files (default: orig.fastqc).
+	-i outputDir - location of output files (default: fastqc).
 </pre>
 
 Run FastQC on sampleID/inputDir/unaligned_1.fq file. FastQC only uses one input file so the unaligned_1.fq file is used whether the data is single- or pair-end.

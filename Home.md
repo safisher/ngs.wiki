@@ -1,6 +1,6 @@
-## ngs: Next Generation Sequencing Pipeline
+## PennSCAP-T Pipeline
 
-ngs is designed to automate the processing of next generation sequencing data. The master script ngs.sh is used to run the various 'modules' (aka 'commands') that perform individual tasks. Each module should perform a single task. The module name (uppercase) is the command name (lowercase). So for example the 'ngs_INIT.sh' file contains the code for the 'INIT' module that will perform the 'init' command. While the module files end in '.sh', then are not meant to be run outside of the ngs.sh script.
+PennSCAP-T Pipeline is designed to automate the processing of next generation sequencing data. The master script ngs.sh is used to run the various 'modules' (aka 'commands') that perform individual tasks. Each module should perform a single task. The module name (uppercase) is the command name (lowercase). So for example the 'ngs_INIT.sh' file contains the code for the 'INIT' module that will perform the 'init' command. While the module files end in '.sh', then are not meant to be run outside of the ngs.sh script.
 
 Current modules:
 
@@ -96,7 +96,7 @@ The pipeline requires various genome and transcriptome library files. **The loca
 ### Additional Documentation
 
 #### [[Data Repository|DataRepo]]
-When lots of sequencing runs are being managed and processed, the process of storing the data gets complicated. [[Data Repository|DataRepo]] outlines a simple scheme for storing NGS data that works well with this NGS pipeline.
+When lots of sequencing runs are being managed and processed, the process of storing the data gets complicated. [[Data Repository|DataRepo]] outlines a simple scheme for storing NGS data that works well with this PennSCAP-T Pipeline.
 
 #### Ancillary Files
 The Ancillary directory contains files that are not required by any modules provided herein although thay may be helpful to prepare files for use with the pipeline and/or process files after pipeline processing.

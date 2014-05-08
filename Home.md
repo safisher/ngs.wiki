@@ -49,6 +49,38 @@ As with the other modules, the PIPELINE module is also run using the ngs.sh comm
 ngs.sh pipeline -i /lab/repo/E.51/raw -o /lab/repo/E.51/analyzed -p 8 -s mm10 sampleID
 </pre>
 
+#### Example Setup and Run
+
+In this example, we assume a data repository located in the directory /NGS_DATA containing three samples named S1, S2, and S3. The unaligned reads files as received from the sequencing center are residing in a subdirectory called 'raw' withing the repository.
+
+  /NGS_DATA/raw/S1/S1_L001_R1_fastq.gz
+  /NGS_DATA/raw/S1/S1_L001_R2_fastq.gz
+  /NGS_DATA/raw/S2/S2_L001_R1_fastq.gz
+  /NGS_DATA/raw/S2/S2_L001_R2_fastq.gz
+  /NGS_DATA/raw/S3/S3_L001_R1_fastq.gz
+  /NGS_DATA/raw/S3/S3_L001_R2_fastq.gz
+
+An 'analyzed' subdirectory should exist within the repository to store the aligned output.
+  /NGS_DATA/analyzed
+
+Note that 'raw' and 'analyzed' are the default directory locations for the pipeline. You can change these defaults by updating the settings at the top of ngs.sh.
+
+The pipeline is assumed to be run from outside of the data repository (ie not in /NGS_DATA) and ideally from a location on a local drive (ie not an NFS partition).
+
+  cd /scratch/working_directory
+
+Within the working_directory, create a symbolic link to the raw and analyzed directories.
+  ln -s /NGS_DATA/raw raw
+  ln -s /NGS_DATA/analyzed analyzed
+
+Now run the pipeline from the working_directory. The INIT module will create a subdirectory in the working_directory called 'S1' and copy the uncompressed reads from /NGS_DATA/raw/S1 to /scratch/working_directory/S1/init. 
+  ngs.sh init S1
+
+To run fastqc you can do the following, after the INIT module has completed. This will put the fastqc output into /scratch/working_directory/S1/fastqc
+  ngs.sh fastqc S1
+
+If you now run the rsync module, it will copy everything from /scratch/working_directory/S1/* (ignoring the init directory) to /NGS_DATA/analyzed/S1/.
+
 ***
 
 ### Requirements

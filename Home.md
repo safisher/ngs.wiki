@@ -66,9 +66,9 @@ An 'analyzed' subdirectory should exist within the repository to store the align
   /NGS_DATA/analyzed
 </pre>
 
-Note that 'raw' and 'analyzed' are the default directory locations for the pipeline. You can change these defaults by updating the settings at the top of ngs.sh.
+'raw' and 'analyzed' are the default directory locations for the pipeline. You can change these defaults by updating the settings at the top of ngs.sh.
 
-The pipeline is assumed to be run from outside of the data repository (ie not in /NGS_DATA) and ideally from a location on a local drive (ie not an NFS partition).
+Since the pipeline might include repeated reading and writing of large data files, it's best to run the pipeline from a fast local drive (i.e. not and NFS partition). However it's typically not a problem for the data repository to be accessible via NFS since there is minimal writing of data to and from the repository.
 <pre>
   cd /scratch/working_directory
 </pre>
@@ -89,7 +89,7 @@ To run fastqc you can do the following, after the INIT module has completed. Thi
   ngs.sh fastqc S1
 </pre>
 
-If you now run the rsync module, it will copy everything from /scratch/working_directory/S1/* (ignoring the init directory) to /NGS_DATA/analyzed/S1/.
+If you now run the rsync module, it will copy everything from /scratch/working_directory/S1/* (excluding the init directory) to /NGS_DATA/analyzed/S1/.
 
 ***
 

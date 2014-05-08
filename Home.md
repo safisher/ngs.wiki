@@ -51,7 +51,7 @@ ngs.sh pipeline -i /lab/repo/E.51/raw -o /lab/repo/E.51/analyzed -p 8 -s mm10 sa
 
 #### Example Setup and Run
 
-In this example, we assume a data repository located in the directory /NGS_DATA containing three samples named S1, S2, and S3. The unaligned reads files as received from the sequencing center are residing in a subdirectory called 'raw' within the repository.
+In this example, we assume a data repository located in the directory /NGS_DATA containing three samples named S1, S2, and S3. The unaligned reads files, as received from the sequencing center, reside in a subdirectory called 'raw' within the repository. Note that each sample is placed in a separate directory using the sample name as the directory name. This is essential for the pipeline to find the relevant files.
 <pre>
   /NGS_DATA/raw/S1/S1_L001_R1_fastq.gz
   /NGS_DATA/raw/S1/S1_L001_R2_fastq.gz

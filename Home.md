@@ -51,33 +51,43 @@ ngs.sh pipeline -i /lab/repo/E.51/raw -o /lab/repo/E.51/analyzed -p 8 -s mm10 sa
 
 #### Example Setup and Run
 
-In this example, we assume a data repository located in the directory /NGS_DATA containing three samples named S1, S2, and S3. The unaligned reads files as received from the sequencing center are residing in a subdirectory called 'raw' withing the repository.
-
+In this example, we assume a data repository located in the directory /NGS_DATA containing three samples named S1, S2, and S3. The unaligned reads files as received from the sequencing center are residing in a subdirectory called 'raw' within the repository.
+<pre>
   /NGS_DATA/raw/S1/S1_L001_R1_fastq.gz
   /NGS_DATA/raw/S1/S1_L001_R2_fastq.gz
   /NGS_DATA/raw/S2/S2_L001_R1_fastq.gz
   /NGS_DATA/raw/S2/S2_L001_R2_fastq.gz
   /NGS_DATA/raw/S3/S3_L001_R1_fastq.gz
   /NGS_DATA/raw/S3/S3_L001_R2_fastq.gz
+</pre>
 
 An 'analyzed' subdirectory should exist within the repository to store the aligned output.
+<pre>
   /NGS_DATA/analyzed
+</pre>
 
 Note that 'raw' and 'analyzed' are the default directory locations for the pipeline. You can change these defaults by updating the settings at the top of ngs.sh.
 
 The pipeline is assumed to be run from outside of the data repository (ie not in /NGS_DATA) and ideally from a location on a local drive (ie not an NFS partition).
-
+<pre>
   cd /scratch/working_directory
+</pre>
 
 Within the working_directory, create a symbolic link to the raw and analyzed directories.
+<pre>
   ln -s /NGS_DATA/raw raw
   ln -s /NGS_DATA/analyzed analyzed
+</pre>
 
 Now run the pipeline from the working_directory. The INIT module will create a subdirectory in the working_directory called 'S1' and copy the uncompressed reads from /NGS_DATA/raw/S1 to /scratch/working_directory/S1/init. 
+<pre>
   ngs.sh init S1
+</pre>
 
 To run fastqc you can do the following, after the INIT module has completed. This will put the fastqc output into /scratch/working_directory/S1/fastqc
+<pre>
   ngs.sh fastqc S1
+</pre>
 
 If you now run the rsync module, it will copy everything from /scratch/working_directory/S1/* (ignoring the init directory) to /NGS_DATA/analyzed/S1/.
 

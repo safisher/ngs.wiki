@@ -3,7 +3,7 @@
 Trim reads using contaminants listed in the 'contaminants.fa' file.
 
 <pre>
-Usage: ngs.sh trim [-i inputDir] [-c contaminantsFile] [-m minLen] [-q phredThreshold] [-rN] [-rAT numBases] [-se] sampleID
+Usage: ngs.sh trim [-i inputDir] [-p] [-c contaminantsFile] [-m minLen] [-q phredThreshold] [-rN] [-rAT numBases] [-se] sampleID
 Input:
 	/lab/repo/resources/trim/contaminants.fa (file containing contaminants)
 	sampleID/inputDir/unaligned_1.fq
@@ -18,8 +18,9 @@ Requires:
     Python version 2.7 or later
 Options:
 	-i inputDir - location of source files (default: orig).
+	-p - Pad paired reads so that they are the same length after all trimming has occured. N's will be added to the 3' end with '#' added to the quality score for each N that is added. This will not do anything for single-end reads. (default: no padding).
 	-c contaminantsFile - file containing contaminants to be trimmed.
-	-m minLen - Minimum size of trimmed read. If trimmed beyond minLen, then read is discarded. If read is paired then read is replaced with N's, unless both reads in pair are smaller than minLen in which case the pair is discarded. (default: 20).
+	-m minLen - Minimum size of trimmed read. If trimmed beyond minLen, then read is discarded. If read is paired then read is replaced with N's, unless both reads in pair are smaller than minLen in which case the pair is discarded. (default: 0).
 	-q phredThreshold - replace base with 'N' if Phred score less than phredThrehold (default: 0). Quality scores are NOT scaled based on encoding scheme. So threshold value should be unscaled. For example, use a threshold of 53 to filter Illumina 1.8 fastq files (Phred+33) based on a Phred score of 20. The quality scores are not changed when low-quality bases are replaced.
 	-rN - trim N's from both ends of reads (default: do not trim).
 	-rAT numBases - number of polyA/T bases to trim (default: 0).

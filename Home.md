@@ -8,6 +8,7 @@ Current modules:
 * [[INIT|ngs_INIT]]: prepare read file(s) for processing
 * [[FASTQC|ngs_FASTQC]]: run FastQC
 * [[BLAST|ngs_BLAST]]: run blast on randomly sampled subset of reads
+* [[RMDUP|ngs_RMDUP]]: remove duplicates
 * [[TRIM|ngs_TRIM]]: trim adapter and poly-A/T contamination (requires Python 2.7 or later)
 * [[RUM|ngs_RUM]]: run RUM on trimmed reads
 * [[RUMSTATUS|ngs_RUMSTATUS]]: get status of RUM run
@@ -112,6 +113,7 @@ Note that the "-P" flag in grep is used in some cases. This works on RHEL 6.x (i
 * FASTQC -	FastQC ( http://www.bioinformatics.babraham.ac.uk/projects/fastqc/ )
 * HTSEQ -	HTSeq ( http://www-huber.embl.de/users/anders/HTSeq/ )
 * HTSEQ -	runHTSeq.py ( https://github.com/safisher/ngs )
+* RMDUP -	removeDuplicates.py ( https://github.com/safisher/ngs )
 * RUM -	RUM ( http://cbil.upenn.edu/RUM )
 * RUM -	samtools ( http://samtools.sourceforge.net/ )
 * STAR -	STAR ( http://code.google.com/p/rna-star )

@@ -19,4 +19,4 @@ Options:
 	-se - single-end reads (default: paired-end)
 </pre>
 
-Remove duplicate reads. This is very RAM intensive, requiring up to twice the input file size in RAM.
+Remove duplicate reads. This is very RAM intensive, requiring RAM amounts up to three times the input file size (e.g. if your fastq files total 20GB then up to 60GB RAM may be used when removing duplicates).

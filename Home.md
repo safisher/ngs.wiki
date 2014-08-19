@@ -118,7 +118,7 @@ Note that the "-P" flag in grep is used in some cases. This works on RHEL 6.x (i
 * RUM -	samtools ( http://samtools.sourceforge.net/ )
 * STAR -	STAR ( http://code.google.com/p/rna-star )
 * STAR -	samtools ( http://samtools.sourceforge.net/ )
-* TRIM -	trimReads.py (**requires Python 2.7 or later**) ( https://github.com/safisher/ngs )
+* TRIM -	trimReads.py (**requires Python 2.7 or later** https://github.com/safisher/ngs )
 
 Note that the Python scripts included here are hardcoded to use /usr/bin/Python. If Python is not installed in /usr/bin, then these files will need to be updated to point to the appropriate Python. Similarly if /usr/bin/Python is older than 2.7, trimReads.py will need to be manually updated to point to a newer version of Python.
 

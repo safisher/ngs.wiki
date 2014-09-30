@@ -15,6 +15,7 @@ Requires:
 	HTSeq ( http://www-huber.embl.de/users/anders/HTSeq/ ). Note that HTSeq requires NumPy.
 	Pysam ( https://pypi.python.org/pypi/pysam )
 	runHTSeq.py ( https://github.com/safisher/ngs )
+	dynamicRange.py ( https://github.com/safisher/ngs )
 Options:
 	-i inputDir - location of source file (default: star).
 	-f inputFile - source file (default: STAR_Unique.bam).

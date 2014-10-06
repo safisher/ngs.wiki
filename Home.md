@@ -111,7 +111,7 @@ Note that the "-P" flag in grep is used in some cases. This works on RHEL 6.x (i
 * BOWTIE -	bowtie ( http://bowtie-bio.sourceforge.net/index.shtml )
 * BOWTIE -	samtools ( http://samtools.sourceforge.net/ )
 * FASTQC -	FastQC ( http://www.bioinformatics.babraham.ac.uk/projects/fastqc/ )
-* HTSEQ -	HTSeq ( http://www-huber.embl.de/users/anders/HTSeq/ )
+* HTSEQ -	HTSeq (**version 0.6 or later** http://www-huber.embl.de/users/anders/HTSeq/ )
 * HTSEQ -	runHTSeq.py ( https://github.com/safisher/ngs )
 * HTSEQ -	dynamicRange.py ( https://github.com/safisher/ngs )
 * RMDUP -	removeDuplicates.py ( https://github.com/safisher/ngs )

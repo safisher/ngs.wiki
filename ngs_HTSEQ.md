@@ -12,7 +12,7 @@ Output:
 	sampleID/htseq/sampleID.htseq.log.txt
 	sampleID/htseq/sampleID.htseq.err.txt
 Requires:
-	HTSeq ( http://www-huber.embl.de/users/anders/HTSeq/ ). Note that HTSeq requires NumPy.
+	HTSeq version 0.6 or later ( http://www-huber.embl.de/users/anders/HTSeq/ ). Note that HTSeq requires NumPy.
 	Pysam ( https://pypi.python.org/pypi/pysam )
 	runHTSeq.py ( https://github.com/safisher/ngs )
 	dynamicRange.py ( https://github.com/safisher/ngs )

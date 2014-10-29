@@ -19,7 +19,7 @@ Options:
 	-s species - expected species
 </pre>
 
-Run blast on 5000 reads randomly sampled from orig/unaligned_1.fq. The output is put in a directory called 'blast'. The speciesCounts.txt file contains number of reads mapping to each species (mouse, rat, human, bacteria, fly, zebra fish, yeast).
+Run blast on 5000 reads randomly sampled from orig/unaligned_1.fq. The output is put in a directory called 'blast'. The speciesCounts.txt file contains number of reads mapping to each species (mouse, rat, human, bacteria, fly, zebra fish, yeast, ERCC).
 
 Blast paramters used:
 <pre>

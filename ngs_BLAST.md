@@ -25,7 +25,12 @@ The blast mappings are split into two files: reads.counted.txt and reads.notCoun
 
 Blast paramters used:
 <pre>
-num_descriptions: 10 num_alignments: 10 word_size: 15 gapopen: 3 gapextend: 1 evalue: 1e-15
+num_descriptions: 10 
+num_alignments: 10 
+word_size: 15 
+gapopen: 3 
+gapextend: 1 
+evalue: 1e-15
 </pre>
 
 ---
@@ -34,5 +39,5 @@ num_descriptions: 10 num_alignments: 10 word_size: 15 gapopen: 3 gapextend: 1 ev
 
 **Blast hits are counted using parseBlast.py as follows:**
 
-Up to 10 mappings are reported per read. If any one of those 10 mappings is to the target species then the read is counted at mapping to the target. If the read does not map to the target species then the read is counted as mapping to all other species that were reported. For example if a read maps to human and mouse while human is the target species, then that read is only counted as mapping to human. If a read maps to mouse and rat with human being the target species then that read is counted both as a mouse hit and a rat hit.
+Up to 10 mappings are reported per read ("num_descriptions: 10"). If any one of those 10 mappings is to the target species then the read is counted at mapping to the target. If the read does not map to the target species then the read is counted as mapping to all other species that were reported. For example if a read maps to human and mouse while human is the target species, then that read is only counted as mapping to human. If a read maps to mouse and rat with human being the target species then that read is counted both as a mouse hit and a rat hit.
  

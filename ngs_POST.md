@@ -6,11 +6,11 @@ This module will compress all fastq files in the specified directory.
 Usage:
 	ngs.sh post [-i inputDir] sampleID
 Input:
-	sampleID/INPUTDIR/unaligned_1.fq
-	sampleID/INPUTDIR/unaligned_2.fq (paired-end reads)
+	sampleID/INPUTDIR/*.fq
+
 Output:
-	sampleID/INPUTDIR/unaligned_1.fq.gz
-	sampleID/INPUTDIR/unaligned_2.fq.gz (paired-end reads)
+	sampleID/INPUTDIR/*.fq.gz
+
 Options:
 	-i - directory containing fastq files to be compressed with gzip (default: sampleID/trim).
 </pre>

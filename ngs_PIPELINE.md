@@ -21,3 +21,19 @@ OPTIONS:
 </pre>
 
 This will process sequencing data using either an RNASeq or WGS (Whole Genome Sequencing) pipeline. For RNASeq the modules used are: init, fastqc, blast, trim, star, post, htseq, blastdb, and rsync. For WGS the modules used are: init, fastqc, blast, trim, bowtie, SPAdes, post, and rsync. See individual modules for documentation.
+
+
+RNASeq modules and arguments (in order):
+<pre>
+INIT
+FASTQC
+BLAST
+TRIM -m 20 -q 53 -rAT 26 -rN -c $REPO_LOCATION/trim/contaminants.fa
+FASTQC -i trim -o fastqc.trim
+STAR
+HTSEQ
+ * if species = "hg38.gencode21.stranded" then [-stranded -introns]
+POST
+RSYNC
+</pre>
+

@@ -175,4 +175,4 @@ In no event unless required by applicable law or agreed to in writing will any c
 
 The pipeline was developed by <a href="http://kim.bio.upenn.edu/wiki/html/Public/StephenFisher.htm">Stephen Fisher</a> and <a href="http://kim.bio.upenn.edu">Junhyong Kim</a> at the University of Pennsylvania. Licensing information can be found in each file or here: <a href="http://kim.bio.upenn.edu/software/LICENSE">http://kim.bio.upenn.edu/software/LICENSE</a>
 
-<img src="http://kim.bio.upenn.edu/cgi-bin/tickle/et.php?prg=ngs&redirect=http://kim.bio.upenn.edu/pub/et.png">
+<img src="http://kim.bio.upenn.edu/pub/et.png">

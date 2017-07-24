@@ -1,0 +1,5 @@
+[![RepoStats](http://kim.bio.upenn.edu/cgi-bin/tickle/et.php?prg=ngs&redirect=http://kim.bio.upenn.edu/pub/et.png)](https://github.com/safisher/ngs/wiki>)
+
+![some text](http://kim.bio.upenn.edu/pub/et.png)
+
+![RepoStats](http://kim.bio.upenn.edu/cgi-bin/tickle/et.php?prg=ngs&redirect=http://kim.bio.upenn.edu/pub/et.png)

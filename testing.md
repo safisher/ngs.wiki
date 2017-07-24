@@ -1,1 +1,0 @@
-<img src="http://kim.bio.upenn.edu/cgi-bin/tickle/et.php?prg=ngs">

@@ -6,3 +6,6 @@
 
 
 <img src="http://kim.bio.upenn.edu/cgi-bin/tickle/et.php?prg=ngs&redirect=http://kim.bio.upenn.edu/pub/et.png" alt="blah">
+
+
+<img src="http://kim.bio.upenn.edu/pub/et.png" alt="foo">

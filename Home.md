@@ -16,7 +16,8 @@ Current modules:
 * [[BOWTIE|ngs_BOWTIE]]: run bowtie on trimmed reads
 * [[SNP|ngs_SNP]]: perform SNP calling on bowtie BAM file
 * [[SPAdes|ngs_SPAdes]]: run SPAdes on trimmed reads
-* [[HTSEQ|ngs_HTSEQ]]: run HTSeq on unique mappers from RUM
+* [[HTSEQ|ngs_HTSEQ]]: run HTSeq on unique mappers from STAR
+* [[VERSE|ngs_VERSE]]: run Verse on unique mappers from STAR
 * [[POST|ngs_POST]]: clean up trimmed data
 * [[BLASTDB|ngs_BLASTDB]]: create blast database from reads
 * [[RSYNC|ngs_RSYNC]]: copy data to analyzed directory

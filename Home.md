@@ -8,6 +8,7 @@ Current modules:
 * [[INIT|ngs_INIT]]: prepare read file(s) for processing
 * [[FASTQC|ngs_FASTQC]]: run FastQC
 * [[BLAST|ngs_BLAST]]: run blast on randomly sampled subset of reads
+* [[BARCODE|ngs_BARCODE]]: select reads with a specific barcode sequence
 * [[RMDUP|ngs_RMDUP]]: remove duplicates
 * [[TRIM|ngs_TRIM]]: trim adapter and poly-A/T contamination (requires Python 2.7 or later)
 * [[RUM|ngs_RUM]]: run RUM on trimmed reads
